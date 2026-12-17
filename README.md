@@ -1,2 +1,8 @@
 # PL_Programs
-This repo. includes programs made by me on different programming languages
+
+This repository has programs I wrote while learning different programming languages.
+
+## Folders
+
+- **C Programs**: practice programs in C
+- **C++ Programs**: practice programs in C++
